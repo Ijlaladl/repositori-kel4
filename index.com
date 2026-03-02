@@ -8,13 +8,9 @@
 </head>
 <body class="grid grid-rows-[auto_1fr_auto] min-h-screen m-0 p-0 font-sans">
 
-     <header id="main-header"
-        class="grid grid-cols-1 items-center bg-pink-600 text-white p-4 h-20 text-center">
-        <div>
-            <h1 class="text-2xl font-bold">BeautyTools 💄</h1>
-            <p class="text-sm">Toko Peralatan Kosmetik Modern</p>
-        </div>
-    </header>
+   <header id="main-header" class="grid grid-cols-1 items-center bg-slate-800 text-white p-4 h-20">
+   </header>
+
 
     <div id="main-wrapper" class="grid grid-cols-5">
 
